@@ -1,72 +1,109 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:141417,100:27272A&height=220&section=header&text=GARY%20PRODUCTION&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=WE%20TURN%20AMBITIOUS%20IDEAS%20INTO%20DIGITAL%20REALITY&descSize=16&descAlignY=58&descColor=C7C9CC&animation=fadeIn" width="100%" alt="Gary Production Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,45:18181B,100:3F3F46&height=240&section=header&text=GARY%20PRODUCTION&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=WE%20TURN%20AMBITIOUS%20IDEAS%20INTO%20DIGITAL%20REALITY&descSize=16&descAlignY=58&descColor=C7C9CC&animation=fadeIn" width="100%" alt="Gary Production Banner" />
 </div>
 
 <div align="center">
   <a href="https://github.com/gary-production-ft/gary_productions">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=FFFFFF&background=00000000&center=true&vCenter=true&width=720&lines=Independent+Technology+%26+Digital+Product+Studio;Liquid-Chrome+3D+Companion+%E2%80%94+GP+ORBIT;28+Public+Repositories+Synchronized+Server-Side;Next.js+16+%C2%B7+TypeScript+%C2%B7+Three.js+%C2%B7+Tailwind+CSS" alt="Animated Studio Tagline" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=FFFFFF&background=00000000&center=true&vCenter=true&width=760&lines=Independent+Technology+%26+Digital+Product+Studio;GP+ORBIT+%E2%80%94+Liquid-Chrome+3D+WebGL+Companion;28+Public+Repositories+Synced+Server-Side;Polished+Silver+%C2%B7+Obsidian+Black+%C2%B7+Editorial+Craft" alt="Gary Production Typing Tagline" />
   </a>
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Next.js-16.5.3-000000?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
-  <img src="https://img.shields.io/badge/TypeScript-5-000000?style=for-the-badge&logo=typescript&logoColor=C7C9CC" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Three.js-0.187.0-000000?style=for-the-badge&logo=threedotjs&logoColor=FFFFFF" alt="Three.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-v4-000000?style=for-the-badge&logo=tailwindcss&logoColor=C7C9CC" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Motion-Spring_Physics-000000?style=for-the-badge" alt="Motion" />
+  <a href="#-live-flagship-deployments"><img src="https://img.shields.io/badge/LIVE_WORK-EXPLORE-FFFFFF?style=for-the-badge&labelColor=000000" alt="Explore Live Work" /></a>
+  <a href="#-system-architecture"><img src="https://img.shields.io/badge/ARCHITECTURE-NEXT.JS_16-C7C9CC?style=for-the-badge&labelColor=000000" alt="Architecture" /></a>
+  <a href="#-metallic-design-system"><img src="https://img.shields.io/badge/UI_SYSTEM-CHROME_%26_BOUNCE-5E6064?style=for-the-badge&labelColor=000000" alt="Metallic UI" /></a>
+  <a href="#-quick-start"><img src="https://img.shields.io/badge/DEPLOY-VERCEL_READY-000000?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Vercel Ready" /></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Next.js-16.5.3-000000?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-5.x-000000?style=flat-square&logo=typescript&logoColor=C7C9CC" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Three.js-0.187.0-000000?style=flat-square&logo=threedotjs&logoColor=FFFFFF" alt="Three.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-v4-000000?style=flat-square&logo=tailwindcss&logoColor=C7C9CC" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Motion-Spring_Physics-000000?style=flat-square" alt="Motion" />
 </p>
 
 ---
 
-## ✦ Overview
+## ✦ What Makes This Studio Platform Different
 
-Official company website and interactive project portfolio for **GARY PRODUCTION** — an independent technology and digital product studio engineering AI/ML systems, full-stack web platforms, Flutter mobile apps, SaaS products, and interactive 3D experiences.
+> **"We combine intelligent engineering, product thinking and exceptional digital experiences to build technology that moves businesses forward."**
 
-### Core Highlights
-- **GP ORBIT (Liquid-Chrome 3D Companion):** Single persistent Three.js `<canvas>` with `RoomEnvironment` studio reflections, bubble-bouncy spring physics, pointer-reactive rotation, and idle throttling (drops to ~15 fps after 3s of inactivity; pauses when hidden/off-screen).
-- **Metallic UI System:** Polished silver, black, and white design tokens (`#000000`, `#FFFFFF`, `#C7C9CC`, `#5E6064`, `#F4F5F6`), chrome-gradient headings, `4°` pointer-tilt `MetallicCard`, `MetallicButton` with light-sweep hover, and `prefers-reduced-motion` support.
-- **Server-Side GitHub Engine:** Synchronizes all **28 public repositories** from `gary-production-ft` via the GitHub REST API with 1-hour ISR revalidation and curated overrides.
+| Pillar | Engineering Implementation |
+| :--- | :--- |
+| **GP ORBIT (3D Companion)** | Single persistent Three.js `<canvas>` using `PMREMGenerator` + `RoomEnvironment` studio reflections, `MeshPhysicalMaterial` (`metalness: 1.0`, `clearcoat: 1.0`), bubble-bouncy spring physics, and automatic 15 fps idle throttling after 3s. |
+| **Metallic UI System** | Shared spring tokens (`stiffness: 300, damping: 18, mass: 0.8`), `4°` pointer-tilt `MetallicCard`, light-sweep `MetallicButton`, and `prefers-reduced-motion` compliance. |
+| **GitHub Ingestion Engine** | Server-side REST synchronization of all **28 public repositories** from `gary-production-ft` with 1-hour ISR revalidation and curated overrides. |
+| **Security & Performance** | Honeypot + rate-limited `/api/contact` (`AbortSignal.timeout(8000)`), `preload="none"` viewport-gated Showreel, and zero exposed secrets. |
 
 ---
 
-<details>
-<summary><strong>⚡ Interactive Architecture & Route Map (Click to Expand)</strong></summary>
+## 🚀 Live Flagship Deployments
 
-| Route | Purpose | Key Features |
-| --- | --- | --- |
-| `/` | Editorial Homepage | Skippable GP intro, 3D Orbit Hero, Showreel, Selected Work, Services, Contact |
-| `/work` | Complete Project Archive | Instant search, URL-synced category/tech/status filters across 28 repos |
-| `/work/[slug]` | Case Study Pages | Problem, solution, architecture, verified outcomes, next-project nav |
-| `/services` | Studio Capabilities | AI/ML, Web, Flutter Mobile, SaaS, Automation, 3D Experiences |
-| `/lab` | Digital Laboratory | Real-time interactive waveform synthesizer & experimental builds |
-| `/studio` | Studio Philosophy | Engineering principles, core stack, and workflow |
-| `/contact` | Project Enquiry | Validated `/api/contact` with honeypot, rate limiting & WhatsApp config |
+| Project | Category | Stack | Live Link |
+| :--- | :--- | :--- | :--- |
+| **Sidhivinayak Jewellers** | Business & Commerce | `TypeScript` · `Next.js` · `Tailwind` | [aathvinayakjwellers.vercel.app ↗](https://aathvinayakjwellers.vercel.app) |
+| **Atelier Coat** | Business & Commerce | `TypeScript` · `React` · `Tailwind` | [client-flame-nu-12.vercel.app ↗](https://client-flame-nu-12.vercel.app) |
+| **The Art of Coffee** | 3D Digital Experience | `TypeScript` · `Three.js` · `React` | [artofcoffee-iota.vercel.app ↗](https://artofcoffee-iota.vercel.app) |
+| **Grill Craft Co.** | Hospitality | `JavaScript` · `React` · `CSS` | [grillcraftco.vercel.app ↗](https://grillcraftco.vercel.app) |
+| **Code Roaster** | Developer Tools | `TypeScript` · `Next.js` · `AI` | [devfest-psi.vercel.app ↗](https://devfest-psi.vercel.app) |
+
+---
+
+## 🎨 Metallic Design System
+
+| Token | Hex | Role |
+| :--- | :--- | :--- |
+| **Obsidian Black** | `#000000` | Primary editorial canvas & dark sections |
+| **Pure White** | `#FFFFFF` | High-contrast ink & alternating light sections |
+| **Brushed Silver** | `#C7C9CC` | Borders, dividers, secondary ink, chrome highlights |
+| **Graphite** | `#5E6064` | Secondary typography on light surfaces |
+| **Pearl** | `#F4F5F6` | Soft light-section surface |
+
+---
+
+## ⚡ System Architecture
+
+<details>
+<summary><strong>Click to expand Route Map & Data Flow</strong></summary>
+
+```text
+GitHub REST API (gary-production-ft)
+   │  (ISR revalidate: 3600s + static fallback)
+   ▼
+src/lib/github.ts ──► src/data/project-overrides.ts (28 Public Repos)
+   │
+   ├──► /               Editorial Story (Intro, 3D Hero, Showreel, Work, Services, Contact)
+   ├──► /work           Searchable Archive (URL-synced category, tech & status filters)
+   ├──► /work/[slug]    28 Individual Case Studies
+   ├──► /services       Studio Capabilities
+   ├──► /lab            Interactive Waveform Synthesizer & Experiments
+   ├──► /studio         Philosophy & Engineering Standards
+   └──► /contact        Validated Form (/api/contact) + Configurable WhatsApp
+```
 
 </details>
 
 <details>
-<summary><strong>🛠 Local Development & Deployment (Click to Expand)</strong></summary>
+<summary><strong>🛠 Quick Start & Local Development (Click to Expand)</strong></summary>
 
 ```bash
-# 1. Install dependencies
+git clone https://github.com/gary-production-ft/gary_productions.git
+cd gary_productions
 npm install
-
-# 2. Run locally
 npm run dev
-
-# 3. Verify lint & production build
-npm run lint
-npm run build
 ```
 
 Optional `.env.local` variables:
-- `GITHUB_TOKEN` — Increases GitHub REST API rate limit from 60 to 5,000 req/hr.
-- `CONTACT_WEBHOOK_URL` — Server-side webhook for `/api/contact` submissions.
+```env
+GITHUB_TOKEN=ghp_...
+CONTACT_WEBHOOK_URL=https://...
+```
 
 </details>
 
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:27272A,50:141417,100:000000&height=110&section=footer" width="100%" alt="Gary Production Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3F3F46,50:18181B,100:000000&height=110&section=footer" width="100%" alt="Gary Production Footer" />
 </div>
