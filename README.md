@@ -9,10 +9,10 @@
 </div>
 
 <p align="center">
-  <a href="#-live-flagship-deployments"><img src="https://img.shields.io/badge/LIVE_WORK-EXPLORE-FFFFFF?style=for-the-badge&labelColor=000000" alt="Explore Live Work" /></a>
-  <a href="#-system-architecture"><img src="https://img.shields.io/badge/ARCHITECTURE-NEXT.JS_16-C7C9CC?style=for-the-badge&labelColor=000000" alt="Architecture" /></a>
-  <a href="#-metallic-design-system"><img src="https://img.shields.io/badge/UI_SYSTEM-CHROME_%26_BOUNCE-5E6064?style=for-the-badge&labelColor=000000" alt="Metallic UI" /></a>
-  <a href="#-quick-start"><img src="https://img.shields.io/badge/DEPLOY-VERCEL_READY-000000?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Vercel Ready" /></a>
+  <a href="https://gary-productions.vercel.app/"><img src="https://img.shields.io/badge/LIVE_SITE-GARY_PRODUCTIONS-FFFFFF?style=for-the-badge&logo=vercel&logoColor=000000&labelColor=000000" alt="Live Site" /></a>
+  <a href="#-live-flagship-deployments"><img src="https://img.shields.io/badge/LIVE_WORK-EXPLORE-C7C9CC?style=for-the-badge&labelColor=000000" alt="Explore Live Work" /></a>
+  <a href="#-system-architecture"><img src="https://img.shields.io/badge/ARCHITECTURE-NEXT.JS_16-5E6064?style=for-the-badge&labelColor=000000" alt="Architecture" /></a>
+  <a href="#-metallic-design-system"><img src="https://img.shields.io/badge/UI_SYSTEM-CHROME_%26_BOUNCE-000000?style=for-the-badge&labelColor=000000" alt="Metallic UI" /></a>
 </p>
 
 <p align="center">

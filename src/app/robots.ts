@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://garyproduction.dev/sitemap.xml",
+    sitemap: "https://gary-productions.vercel.app/sitemap.xml",
   };
 }

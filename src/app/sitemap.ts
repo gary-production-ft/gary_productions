@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { getAllProjects } from "@/lib/github";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const baseUrl = "https://garyproduction.dev";
+  const baseUrl = "https://gary-productions.vercel.app";
   const projects = await getAllProjects();
 
   const staticRoutes = ["", "/work", "/services", "/lab", "/studio", "/contact"].map(

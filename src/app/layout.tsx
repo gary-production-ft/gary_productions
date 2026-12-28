@@ -28,7 +28,7 @@ const jetbrains = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://garyproduction.dev"),
+  metadataBase: new URL("https://gary-productions.vercel.app"),
   title: {
     default: "GARY PRODUCTION — Technology & Digital Product Studio",
     template: "%s | GARY PRODUCTION",
@@ -58,7 +58,7 @@ export default function RootLayout({
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "GARY PRODUCTION",
-    url: "https://garyproduction.dev",
+    url: "https://gary-productions.vercel.app",
     sameAs: ["https://github.com/gary-production-ft"],
     description:
       "Independent technology and digital product studio building custom websites, AI/ML systems, Flutter mobile apps, and SaaS platforms.",
