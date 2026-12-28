@@ -1,0 +1,14 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gp-chrome" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="30%" stop-color="#C7C9CC" />
+      <stop offset="55%" stop-color="#6F7378" />
+      <stop offset="80%" stop-color="#E9EBEE" />
+      <stop offset="100%" stop-color="#9A9DA2" />
+    </linearGradient>
+  </defs>
+  <polygon points="12,2 52,2 62,12 62,52 52,62 12,62 2,52 2,12" fill="#000000" stroke="url(#gp-chrome)" stroke-width="2.5" />
+  <path d="M30 20H18C15.8 20 14 21.8 14 24V40C14 42.2 15.8 44 18 44H30V32H23" stroke="url(#gp-chrome)" stroke-width="3.5" stroke-linecap="square" />
+  <path d="M36 44V20H46C48.8 20 51 22.2 51 25V29C51 31.8 48.8 34 46 34H36" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="square" />
+</svg>
